@@ -43,7 +43,7 @@ favicon = "favicon.png"
 toc = true
 styles = ["mods.css"]
 # Extra scripts
-scripts = ["scripts/addmeta.js", "scripts/ext-table.js"]
+scripts = ["scripts/yandex-metrika.js", "scripts/addmeta.js", "scripts/ext-table.js"]
 
 [extra.nav]
 show_feed = false
